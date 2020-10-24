@@ -1,5 +1,5 @@
 - **[Home](https://github.com/Five-Fishes/On-Demand-Car-Servicing-Backend/wiki)**
 - **[Sprints](https://github.com/Five-Fishes/On-Demand-Car-Servicing-Backend/wiki/Sprints)**
-  - [Sprint 1](https://github.com/Five-Fishes/On-Demand-Car-Servicing-Backend/wiki/#Sprint-1)
+  - [Sprint 1](https://github.com/Five-Fishes/On-Demand-Car-Servicing-Backend/wiki/Sprints#sprint-1)
 - **[Issues and Solutions](https://github.com/Five-Fishes/On-Demand-Car-Servicing-Backend/wiki/Issues-and-Solutions)**
 - **[Developer Documentation](https://github.com/Five-Fishes/On-Demand-Car-Servicing-Backend/wiki/Developer-Documentation)**
