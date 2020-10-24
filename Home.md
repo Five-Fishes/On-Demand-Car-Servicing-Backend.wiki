@@ -1,4 +1,4 @@
-### Welcome to the On-Demand-Car-Servicing-Backend wiki!
+# Welcome to the On-Demand-Car-Servicing-Backend wiki!
 
 In this wiki, we will discuss and try to record the whole SDLC as complete as possible to serve as guidance to new developers. This is also a process to train our own documentation skills as well as encourages knowledge sharing.
 
