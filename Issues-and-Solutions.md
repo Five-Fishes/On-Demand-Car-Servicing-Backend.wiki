@@ -1,0 +1,1 @@
+Issues encountered along the development and solutions we took
